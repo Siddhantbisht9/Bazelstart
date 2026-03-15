@@ -55,3 +55,7 @@ permanently on your Windows system:
 ---
 
 This setup enables smooth compilation of C++ projects with Bazel on Windows using Visual Studio Build Tools.
+
+
+Download Bazelisk from https://github.com/bazelbuild/bazelisk/releases
+Downlaod builder tool from https://github.com/bazelbuild/buildtools/releases
